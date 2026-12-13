@@ -1,10 +1,13 @@
-function App() {
+import { Routes, Route } from "react-router-dom";
+
+import HomePage from "./pages/HomePage";
+import ProjectPage from "./pages/ProjectPage";
+
+export default function App() {
   return (
-    <main>
-      <h1>Mila Cacho</h1>
-      <p>Front-end Developer</p>
-    </main>
+    <Routes>
+      <Route path="/" element={<HomePage />} />
+      <Route path="/projects/:slug" element={<ProjectPage />} />
+    </Routes>
   );
 }
-
-export default App;
