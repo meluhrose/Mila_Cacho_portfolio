@@ -1,0 +1,67 @@
+:root {
+  /* Background and surface colours */
+  --color-background: #eae6fa;
+  --color-surface: #f9f7ff;
+  --color-surface-light: #ffffff;
+  --color-surface-secondary: #d5c9f2;
+
+  /* Brand and decorative colours */
+  --color-accent: #6f73d2;
+  --color-accent-secondary: #b3a3e3;
+  --color-accent-muted: #d5c9f2;
+
+  /* Interactive colours */
+  --color-primary: #51418c;
+  --color-primary-hover: #392b69;
+  --color-primary-rgb: 81, 65, 140;
+
+  /* Text colours */
+  --color-text: #211830;
+  --color-text-muted: #554b68;
+  --color-text-light: #ffffff;
+
+  /* Borders */
+  --color-border: #cfc4e5;
+
+  /* Typography */
+  --font-display: "Jersey 10", cursive;
+  --font-body: "Roboto Condensed", sans-serif;
+
+  /* Font sizes */
+  --fs-hero: clamp(1.75rem, 4.5vw, 3rem);
+  --fs-h1: clamp(1.5rem, 3.5vw, 2.5rem);
+  --fs-h2: clamp(1rem, 2.5vw, 1.5rem);
+  --fs-h3: clamp(1.25rem, 2vw, 1.5rem);
+  --fs-h4: 1.125rem;
+
+  --fs-body-lg: 1.25rem;
+  --fs-body-md: 1.125rem;
+  --fs-body-sm: 1rem;
+  --fs-caption: 0.875rem;
+
+  /* Font weights */
+  --font-weight-regular: 400;
+  --font-weight-medium: 500;
+  --font-weight-semibold: 600;
+  --font-weight-bold: 700;
+
+  /* Border radius */
+  --radius-sm: 8px;
+  --radius-md: 12px;
+  --radius-lg: 20px;
+  --radius-xl: 28px;
+  --radius-pill: 50rem;
+
+  /* Shadows */
+  --shadow-sm: 0 2px 8px rgba(30, 16, 20, 0.06);
+  --shadow-md: 0 6px 20px rgba(30, 16, 20, 0.1);
+  --shadow-lg: 0 12px 32px rgba(30, 16, 20, 0.15);
+
+  /* Transitions */
+  --transition-fast: 150ms ease;
+  --transition-default: 250ms ease;
+
+  /* Layout */
+  --content-max-width: 1200px;
+  --article-max-width: 850px;
+}
