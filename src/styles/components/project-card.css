@@ -1,0 +1,65 @@
+/* Project Card */
+.project-card {
+  --bs-card-bg: var(--color-surface-light);
+  --bs-card-color: var(--color-text);
+  --bs-card-border-color: var(--color-border);
+  --bs-card-border-radius: var(--radius-lg);
+
+  overflow: hidden;
+  box-shadow: var(--shadow-sm);
+  transition:
+    transform var(--transition-default),
+    box-shadow var(--transition-default);
+}
+
+/* Project Thumbnail */
+.project-card-image {
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+  border-bottom: 1px solid var(--color-border);
+}
+
+/* Project Category */
+.project-category {
+  font-family: var(--font-body);
+  font-size: var(--fs-caption);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+/* Project Title */
+.project-title {
+  font-family: var(--font-body);
+  font-size: var(--fs-h3);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+/* Project Description */
+.project-description {
+  font-size: var(--fs-body-sm);
+  color: var(--color-text-muted);
+  line-height: 1.6;
+}
+
+/* Hover Effect */
+@media (hover: hover) {
+  .project-card:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-md);
+  }
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .project-card {
+    transition: none;
+  }
+
+  .project-card:hover {
+    transform: none;
+  }
+}

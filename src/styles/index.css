@@ -8,3 +8,6 @@
 /* Design system */
 @import "./variables.css";
 @import "./global.css";
+
+/* Component styles */
+@import "./components/project-card.css";
