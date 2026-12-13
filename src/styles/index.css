@@ -1,0 +1,10 @@
+/* Google Fonts */
+@import url("https://fonts.googleapis.com/css2?family=Jersey+10&family=Roboto+Condensed:ital,wght@0,100..900;1,100..900&display=swap");
+
+/* Bootstrap and Bootstrap Icons */
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "bootstrap-icons/font/bootstrap-icons.css";
+
+/* Design system */
+@import "./variables.css";
+@import "./global.css";
