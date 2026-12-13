@@ -97,11 +97,17 @@ img {
   max-width: var(--article-max-width);
 }
 
-/* Shared section styling */
+/* Shared Portfolio Section */
 .portfolio-section {
   background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
   border-radius: var(--radius-xl);
   box-shadow: var(--shadow-sm);
+}
+
+/* Section Scroll Offset */
+.portfolio-section[id] {
+  scroll-margin-top: 2rem;
 }
 
 /* Primary button */
