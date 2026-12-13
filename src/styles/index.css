@@ -11,3 +11,5 @@
 
 /* Component styles */
 @import "./components/project-card.css";
+@import "./components/about.css";
+@import "./components/skills.css";

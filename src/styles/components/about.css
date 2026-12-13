@@ -1,0 +1,33 @@
+/* Profile Picture */
+.profile-picture {
+  width: 100%;
+  max-width: 280px;
+  aspect-ratio: 1 / 1;
+  object-fit: cover;
+  object-position: center 10%;
+  border: 3px solid var(--color-accent-secondary);
+  box-shadow: var(--shadow-md);
+}
+
+/* About Label */
+.about-label {
+  font-size: var(--fs-body-sm);
+  color: var(--color-primary);
+  letter-spacing: 0.08em;
+}
+
+/* Name */
+.my-name {
+  font-family: var(--font-display);
+  font-size: var(--fs-hero);
+  color: var(--color-text);
+  line-height: 1.5;
+}
+
+/* Subtitle */
+.about-subtitle {
+  font-family: var(--font-body);
+  font-size: var(--fs-h3);
+  font-weight: var(--font-weight-semibold);
+  color: var(--color-primary);
+}
