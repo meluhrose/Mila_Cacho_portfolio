@@ -30,9 +30,7 @@ export default function SkillsSection() {
                 loading="lazy"
               />
 
-              <span className="skill-name text-center">
-                {skill.name}
-              </span>
+              <span className="skill-name text-center">{skill.name}</span>
             </div>
           </li>
         ))}
