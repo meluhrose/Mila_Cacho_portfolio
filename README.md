@@ -1,12 +1,16 @@
 # 📝My Portfolio
 
-My portfolio that represents me and my process of being a front end development student.
+My portfolio displaying my journey as a Frontend developer, my technical skills, creative background and selected projects developed throughout my Frontend Development studies at Noroff
 
 <img width="625" height="750" alt="image" src="https://github.com/user-attachments/assets/b82ae5c2-fe0f-48ec-9fc6-1f48fc1b3de2" />
 
 ## Description
 
-Here, I have created a portfolio that showcases a bit about me and the latest projects that I have worked on this year.
+This portfolio is an updated version of my original Portfolio 1 course assignment at Noroff.
+
+The portfolio has been rebuilt using technologies such as; React, TypeScript, and Bootstrap. Focusing on reusable components, responsive design, accessibility and maintainability. 
+
+While maintaining the personality and retro inspired visual components of my original portfolio, the updated version introduces a well complimentary colour palette, improved layouts and individual project articles displaying my development process and progression. 
 
 ## 🛠 Built With
 
