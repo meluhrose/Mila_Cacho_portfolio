@@ -1,0 +1,72 @@
+/* Contact Section */
+.contact-section {
+  background-color: var(--color-primary-hover);
+  color: var(--color-text-light);
+}
+
+.contact-section h2 {
+  color: var(--color-text-secondary);
+}
+
+/* Contact Cards */
+.contact-card {
+  background-color: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+  color: var(--color-text);
+  transition:
+    transform var(--transition-default),
+    box-shadow var(--transition-default),
+    background-color var(--transition-default);
+}
+
+/* Contact Icons */
+.contact-icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 56px;
+  height: 56px;
+  font-size: 1.5rem;
+  background-color: var(--color-background);
+  color: var(--color-primary);
+  border-radius: var(--radius-pill);
+}
+
+/* Contact Card Typography */
+.contact-card-title {
+  font-size: var(--fs-body-lg);
+  font-weight: var(--font-weight-bold);
+  color: var(--color-text);
+}
+
+.contact-card-description {
+  font-size: var(--fs-body-sm);
+  color: var(--color-text-muted);
+}
+
+/* Hover Effect */
+@media (hover: hover) {
+  .contact-card:hover {
+    transform: translateY(-4px);
+    background-color: var(--color-surface-secondary);
+    box-shadow: var(--shadow-md);
+  }
+}
+
+/* Keyboard Accessibility */
+.contact-card:focus-visible {
+  outline: 3px solid var(--color-surface-light);
+  outline-offset: 4px;
+}
+
+/* Reduced Motion Accessibility */
+@media (prefers-reduced-motion: reduce) {
+  .contact-card {
+    transition: none;
+  }
+
+  .contact-card:hover {
+    transform: none;
+  }
+}

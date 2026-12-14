@@ -1,8 +1,8 @@
 import profilePicture from "../../assets/mila-portfolio.jpg";
 
 export default function AboutSection() {
-  function scrollToProjects() {
-    document.getElementById("projects")?.scrollIntoView({
+  function scrollToSection(sectionId: string) {
+    document.getElementById(sectionId)?.scrollIntoView({
       block: "start",
     });
   }
@@ -33,47 +33,42 @@ export default function AboutSection() {
             Mila Cacho
           </h1>
 
-          <h2 className="about-subtitle mb-4">
-            Frontend Developer
-          </h2>
+          <h2 className="about-subtitle mb-4">Frontend Developer</h2>
 
           <p>
-            Hi there! I'm currently studying Frontend Development
-            at Noroff. I enjoy turning ideas into digital experiences
-            with thoughtful design and a focus on usability and
-            simplicity.
+            Hi there! I'm currently studying Frontend Development at Noroff. I
+            enjoy turning ideas into digital experiences with thoughtful design
+            and a focus on usability and simplicity.
           </p>
 
           <p>
-            When I'm not coding or designing, you'll find me
-            experimenting with fashion, spinning vinyl records
-            or spending quality time with my dog.
+            When I'm not coding or designing, you'll find me experimenting with
+            fashion, spinning vinyl records or spending quality time with my
+            dog.
           </p>
 
           <p>
-            Feel free to explore my portfolio and reach out
-            if you'd like to connect!
+            Feel free to explore my portfolio and reach out if you'd like to
+            connect!
           </p>
 
           <div className="d-flex flex-wrap gap-3 mt-4">
             <button
               type="button"
               className="btn primary-btn"
-              onClick={scrollToProjects}
+              onClick={() => scrollToSection("projects")}
             >
               Check out my projects
-              <i
-                className="bi bi-arrow-down ms-2"
-                aria-hidden="true"
-              />
+              <i className="bi bi-arrow-down ms-2" aria-hidden="true" />
             </button>
 
-            <a
-              href="mailto:meluhrose@gmail.com"
+            <button
+              type="button"
               className="btn secondary-btn"
+              onClick={() => scrollToSection("contact")}
             >
               Reach out
-            </a>
+            </button>
           </div>
         </div>
       </div>

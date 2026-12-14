@@ -10,7 +10,6 @@ import tailwindLogo from "../assets/stack-icons/tailwindcss-logo.png";
 import nextjsLogo from "../assets/stack-icons/nextjs-logo.png";
 import npmLogo from "../assets/stack-icons/npmjs-logo.png";
 
-
 interface Skill {
   name: string;
   icon: string;

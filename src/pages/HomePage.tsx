@@ -1,5 +1,6 @@
 import AboutSection from "../components/home/AboutSection";
 import ProjectGrid from "../components/projects/ProjectGrid";
+import ContactSection from "../components/home/ContactSection";
 import SkillsSection from "../components/home/SkillsSection";
 
 export default function HomePage() {
@@ -17,6 +18,7 @@ export default function HomePage() {
         >
           <ProjectGrid />
         </section>
+        <ContactSection />
       </div>
     </main>
   );
