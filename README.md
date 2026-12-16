@@ -2,7 +2,12 @@
 
 My portfolio displaying my journey as a Frontend developer, my technical skills, creative background and selected projects developed throughout my Frontend Development studies at Noroff
 
-<img width="625" height="750" alt="image" src="https://github.com/user-attachments/assets/b82ae5c2-fe0f-48ec-9fc6-1f48fc1b3de2" />
+## Preview
+
+<img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/458583dd-a6da-449c-88e8-173cb6ab0970" />
+<img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/66892b4e-b3fc-415d-b537-6e4b16a831fa" />
+
+
 
 ## Description
 
