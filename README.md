@@ -13,14 +13,43 @@ The portfolio has been rebuilt using technologies such as; React, TypeScript, an
 While maintaining the personality and retro inspired visual components of my original portfolio, the updated version introduces a well complimentary colour palette, improved layouts and individual project articles displaying my development process and progression. 
 
 ## 🛠 Built With
-
-- HTML
+- React
+- TypeScript
+- Vite
+- Bootstrap
+- Bootstrap icons
+- React Router
 - CSS
-- JavaScript
-- VSCODE
-- GITHUB
+- GitHub
+- VsCode
+
+## Features
+- Responsive and mobile friendly layout
+- Personal introduction and profile picture
+- Technology and skills displayed
+- Reusable project cards
+- Individual project articles using dynamic routing
+- Project link sharing functionality
+- Links to live projects and GitHub respositories
+- Contact section with a link to my GitHub page, downloadable CV and email
+- Consistent styling using global CSS variables
+
+## Portfolio 2 Improvements
+
+- Migrated the portfolio to React and TypeScript
+- Introduced reusable components to improve maintainability
+- Implemented React Router for individual project pages
+- Integrated Bootstrap's responsive grid system and utility classes
+- Updated the About me, My skills, and contact sections
+- Added three new features projects that directs to detailed project articles
+- Link sharing functionality for each project
+- Improved semantic structure and accessibility
 
 ## Getting Started
+
+### Prerequisites
+- Node.js
+- npm
 
 ### Installing
 
@@ -29,8 +58,13 @@ While maintaining the personality and retro inspired visual components of my ori
 ```bash
 git clone https://github.com/meluhrose/Mila_Cacho_portfolio.git
 ```
+2. Navigate to the project directory
 
-2. Install the dependencies:
+```bash
+cd Mila_Cacho_portfolio
+```
+
+4. Install the dependencies:
 
 ```
 npm install
@@ -38,11 +72,19 @@ npm install
 
 ### Running
 
-To run the app, run the following commands:
+To run the app, run the following command:
 
 ```bash
-npm run start
+npm run dev
 ```
+
+## Deployment
+
+The portfolio is deployed using GitHub Pages and GitHub Actions.
+
+The application uses Vite for production builds and HashRouter to support navigation between pages on GitHub Pages.
+
+[View Live Portfolio](https://meluhrose.github.io/Mila_Cacho_portfolio/)
 
 ## 🤍 Contact
 
