@@ -7,17 +7,16 @@ My portfolio displaying my journey as a Frontend developer, my technical skills,
 <img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/458583dd-a6da-449c-88e8-173cb6ab0970" />
 <img width="720" height="720" alt="image" src="https://github.com/user-attachments/assets/66892b4e-b3fc-415d-b537-6e4b16a831fa" />
 
-
-
 ## Description
 
 This portfolio is an updated version of my original Portfolio 1 course assignment at Noroff.
 
-The portfolio has been rebuilt using technologies such as; React, TypeScript, and Bootstrap. Focusing on reusable components, responsive design, accessibility and maintainability. 
+The portfolio has been rebuilt using technologies such as; React, TypeScript, and Bootstrap. Focusing on reusable components, responsive design, accessibility and maintainability.
 
-While maintaining the personality and retro inspired visual components of my original portfolio, the updated version introduces a well complimentary colour palette, improved layouts and individual project articles displaying my development process and progression. 
+While maintaining the personality and retro inspired visual components of my original portfolio, the updated version introduces a well complimentary colour palette, improved layouts and individual project articles displaying my development process and progression.
 
 ## 🛠 Built With
+
 - React
 - TypeScript
 - Vite
@@ -29,6 +28,7 @@ While maintaining the personality and retro inspired visual components of my ori
 - VsCode
 
 ## Features
+
 - Responsive and mobile friendly layout
 - Personal introduction and profile picture
 - Technology and skills displayed
@@ -57,6 +57,7 @@ While maintaining the personality and retro inspired visual components of my ori
 ## Getting Started
 
 ### Prerequisites
+
 - Node.js
 - npm
 
@@ -67,6 +68,7 @@ While maintaining the personality and retro inspired visual components of my ori
 ```bash
 git clone https://github.com/meluhrose/Mila_Cacho_portfolio.git
 ```
+
 2. Navigate to the project directory
 
 ```bash
