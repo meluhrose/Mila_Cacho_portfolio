@@ -50,6 +50,10 @@ While maintaining the personality and retro inspired visual components of my ori
 - Link sharing functionality for each project
 - Improved semantic structure and accessibility
 
+**Style Guide: Portfolio 1 vs. Portfolio 2**
+
+<img width="724" height="717" alt="Style Guide" src="https://github.com/user-attachments/assets/d8a8b29c-7860-4f8c-95bd-7c9d8f7da931" />
+
 ## Getting Started
 
 ### Prerequisites
