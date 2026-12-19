@@ -1,3 +1,5 @@
+import resume from '../../assets/Mila_Cacho_resume.pdf';
+
 export default function ContactSection() {
   return (
     <section
@@ -52,7 +54,7 @@ export default function ContactSection() {
         {/* Download CV */}
         <div className="col">
           <a
-            href={`${import.meta.env.BASE_URL}Mila_Cacho_resume.pdf`}
+            href={resume}
             download="Mila_Cacho_resume.pdf"
             className="contact-card h-100 d-flex flex-column align-items-center gap-3 p-4 text-center text-decoration-none"
           >
